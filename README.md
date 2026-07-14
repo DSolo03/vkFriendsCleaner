@@ -1,6 +1,6 @@
 
 # VK Friends Cleaner
-A Python script to clean VK friends list by removing deleted accounts and inactive users. 
+A Python application to clean VK friends list by removing deleted accounts and inactive users. 
 
 ## Features
 
